@@ -1,0 +1,12 @@
+# Python & Virtual Environments
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Checkpoints & legacy backup
+.ipynb_checkpoints/
+_legacy_backup/
+
+# Large raw dataset (optional, but keep under GitHub limits if >100MB)
+# energy_data_set.csv is ~12MB, so it is safe to push
