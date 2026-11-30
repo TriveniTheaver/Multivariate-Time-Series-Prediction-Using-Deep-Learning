@@ -90,13 +90,22 @@ This dual structure satisfies both interactive research exploration and modular 
    pip install -r requirements.txt
    ```
 
-2. **Run All Pipeline Notebooks**:
-   Open Jupyter and execute the numbered notebooks in `notebooks/` sequentially:
-   - `01_EDA_Preprocessing.ipynb`
-   - `02_FeatureEngineering_Baselines.ipynb`
-   - `03_ModelDevelopment.ipynb`
-   - `04_ModelEvaluation.ipynb`
-   - `05_ModelOptimization.ipynb`
+2. **Execution Options (Choose Either Method)**:
+
+   * **Option 1 — Interactive Notebooks (`notebooks/`)**:
+     Open Jupyter or VS Code and run the numbered notebooks sequentially from `01` to `05`:
+     * `notebooks/01_EDA_Preprocessing.ipynb`
+     * `notebooks/02_FeatureEngineering_Baselines.ipynb`
+     * `notebooks/03_ModelDevelopment.ipynb`
+     * `notebooks/04_ModelEvaluation.ipynb`
+     * `notebooks/05_ModelOptimization.ipynb`
+
+   * **Option 2 — Modular Python Source Files (`src/`)**:
+     If you prefer working with standalone Python files, all decoupled modules are available inside the `src/` folder to open, inspect, or run:
+     * `src/data_preprocessing.py` — Data loading, cleaning, and chronological scaling
+     * `src/feature_engineering.py` — Autoregressive lags, rolling statistics, and feature selection
+     * `src/model.py` — PyTorch dataset tensors and deep learning model architectures
+     * `src/train.py` — Model training loop, early stopping, and metric evaluation routines
 
 
 ---
