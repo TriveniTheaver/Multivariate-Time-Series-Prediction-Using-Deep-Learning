@@ -14,3 +14,8 @@ _legacy_backup/
 # Internal utility scripts — not part of the submission
 generate_report_doc.py
 PROJECT_HANDOVER.md
+
+# Generated reports (keep locally, not in repo)
+*.docx
+*.pdf
+~$*.docx
