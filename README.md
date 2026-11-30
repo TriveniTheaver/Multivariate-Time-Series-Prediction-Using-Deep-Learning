@@ -98,13 +98,7 @@ This dual structure satisfies both interactive research exploration and modular 
    - `04_ModelEvaluation.ipynb`
    - `05_ModelOptimization.ipynb`
 
-3. **Rebuild Word Report (`.docx`)**:
-   ```bash
-   python generate_report_doc.py
-   ```
 
 ---
 
-## 👤 Author
-- **Tanvi Theaver** — *AI Intern Candidate*
-- Assessment Submission Date: **November 30, 2026**
+
