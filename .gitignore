@@ -15,6 +15,7 @@ _legacy_backup/
 generate_report_doc.py
 fix_toc.py
 make_clickable_toc.py
+fix_hyperlink_navigation.py
 PROJECT_HANDOVER.md
 
 # Generated reports & temporary files (keep locally, not in repo)
