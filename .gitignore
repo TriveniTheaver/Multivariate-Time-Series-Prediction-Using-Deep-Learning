@@ -14,6 +14,7 @@ _legacy_backup/
 # Internal utility scripts — not part of the submission
 generate_report_doc.py
 fix_toc.py
+make_clickable_toc.py
 PROJECT_HANDOVER.md
 
 # Generated reports & temporary files (keep locally, not in repo)
