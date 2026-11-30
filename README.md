@@ -17,11 +17,11 @@ An enterprise-grade deep learning solution for 10-minute ahead residential appli
 
 ---
 
-## 🏆 Champion Model Results (Test Partition, N = 3,947)
+## 🏆 Best Model Results (Test Partition, N = 3,947)
 
 | Model Architecture | Test MAE (Wh) | Test RMSE (Wh) | Test $R^2$ Score | Test MAPE (%) |
 | :--- | :---: | :---: | :---: | :---: |
-| **PyTorch LSTM (Champion)** | **25.41** | **57.13** | **0.6063** | **22.43%** |
+| **PyTorch LSTM (Best)** | **25.41** | **57.13** | **0.6063** | **22.43%** |
 | PyTorch CNN-LSTM | 26.00 | 57.22 | 0.6050 | 23.49% |
 | PyTorch GRU | 26.38 | 57.58 | 0.5999 | 24.56% |
 | Random Forest Regressor | 25.90 | 59.02 | 0.5797 | 23.42% |
