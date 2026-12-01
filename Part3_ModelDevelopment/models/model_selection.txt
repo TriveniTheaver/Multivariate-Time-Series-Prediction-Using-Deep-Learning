@@ -1,3 +1,0 @@
-Validation Champion: Baseline: Random Forest Regressor
-Lookback Window (SEQ_LEN): 6
-Selected Features (15): ['Appliances', 'appliances_lag_10m', 'appliances_roll_mean_1h', 'appliances_roll_std_3h', 'appliances_roll_mean_3h', 'appliances_roll_std_1h', 'appliances_lag_20m', 'appliances_lag_30m', 'appliances_lag_2h', 'appliances_lag_1h', 'hour_sin', 'hour', 'hour_cos', 'lights', 'is_peak_hours']

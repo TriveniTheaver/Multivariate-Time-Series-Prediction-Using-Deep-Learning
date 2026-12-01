@@ -23,3 +23,11 @@ PROJECT_HANDOVER.md
 *.pdf
 ~$*.docx
 
+# Local Part1-Part5 working folders (contents consolidated into notebooks/, data/, models/, reports/)
+Part1_EDA_Preprocessing/
+Part2_FeatureEngineering/
+Part3_ModelDevelopment/
+Part4_ModelEvaluation/
+Part5_ModelOptimization/
+anaconda_projects/
+

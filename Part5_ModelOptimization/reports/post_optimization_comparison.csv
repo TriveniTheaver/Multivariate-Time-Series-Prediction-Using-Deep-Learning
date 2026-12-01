@@ -1,3 +1,0 @@
-Model State,Test MAE (Wh),Test RMSE (Wh),Test R2 Score,Test MAPE (%),Configuration Details
-Pre-Optimization (Default LSTM),25.41,57.13,0.6063,22.43,"Hidden=64, Layers=2, Dropout=0.2, LR=0.001, Batch=64"
-Post-Optimization (Config 1 (Part 3 Default)),25.41,57.13,0.6063,22.43,"Hidden=64, Layers=2, Dropout=0.2, LR=0.001, Batch=64"
