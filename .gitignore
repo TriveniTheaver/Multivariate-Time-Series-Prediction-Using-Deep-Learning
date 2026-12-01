@@ -18,9 +18,10 @@ make_clickable_toc.py
 fix_hyperlink_navigation.py
 PROJECT_HANDOVER.md
 
-# Generated reports & temporary files (keep locally, not in repo)
+# Generated draft reports & temporary files (keep locally, not in repo; final PDF in reports/ is tracked)
 *.docx
 *.pdf
+!reports/*.pdf
 ~$*.docx
 
 # Local Part1-Part5 working folders (contents consolidated into notebooks/, data/, models/, reports/)

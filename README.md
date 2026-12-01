@@ -58,14 +58,14 @@ ai_assessment/
 │   ├── x_scaler.joblib & y_scaler.joblib     # Training-fitted StandardScalers
 │   └── feature_columns.joblib                # 15 selected feature names
 ├── reports/
-│   ├── figures/                              # All 17 high-res diagnostic plots (plot_01 to plot_17)
-│   ├── final_test_metrics.csv                # Part 4 benchmark metrics
-│   ├── test_predictions.csv                  # Single-pass test inferences
-│   ├── hyperparameter_tuning_results.csv     # Part 5 grid search leaderboard
-│   └── post_optimization_comparison.csv     # Before vs. After test comparison
-├── Appliance_Energy_Prediction_Technical_Report.docx # Master 10-section technical report (2.44 MB)
-├── requirements.txt                          # Python dependencies
-└── README.md                                 # Technical documentation
+│   ├── figures/                                          # Diagnostic plots (plot_01 to plot_17)
+│   ├── Appliance_Energy_Prediction_Technical_Report.pdf  # Final 10-section technical report
+│   ├── final_test_metrics.csv                            # Part 4 benchmark metrics
+│   ├── test_predictions.csv                              # Single-pass test inferences
+│   ├── hyperparameter_tuning_results.csv                 # Part 5 grid search leaderboard
+│   └── post_optimization_comparison.csv                  # Before vs. After test comparison
+├── requirements.txt                                      # Python dependencies
+└── README.md                                             # Technical documentation
 ```
 
 ---
